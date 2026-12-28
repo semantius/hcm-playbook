@@ -1,8 +1,8 @@
 # HCM Playbook
 
 Free Human Capital Management (HCM) playbook skill: give it to Meta Muse,
-Grok Bot or Claude Code and your agent builds it for you: Employee,
-Department, Job Title, Location, and more.
+Grok Bot or Claude Code and your agent builds it for you: Employees,
+Departments, Jobs, Locations, and more.
 
 Run the single source of truth for your workforce, from the employee record
 to org structure, positions, and the full hire-to-retire lifecycle. Your
@@ -15,26 +15,23 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Human Capital Management module. The common setup includes
-Employee records, Emergency contacts, Pay records, Time off balances, Time
-off requests, Company holidays, Employee documents, Job history, Time off
-policies, Bank and tax details, Onboarding, Payroll preparation, Time off
-balance history, Benefits enrollment, Time off by length of service, Payroll
-runs, Onboarding templates, Policy acknowledgments, Time tracking.
+Employee records, Time off, Emergency contacts, Pay rates, Onboarding,
+Offboarding, Performance reviews, I-9 forms, Job changes, Benefits
+enrollment, Policy acknowledgments, Time tracking, Checklist templates,
+Company holidays, Leaves of absence, Applicant tracking.
 
-Common setup entities: Employee, Department, Job Title, Location, Emergency
-Contact, Compensation Record, Time Off Balance, Time Off Request, Time Off
-Type, Holiday, Employee Document, Job Change, Time Off Policy, Time Off
-Policy Assignment, Bank Account, Tax Withholding Election, Onboarding,
-Onboarding Step, Pay Period, Payroll Input, Pay Code, Time Off Balance
-Entry, Benefit Enrollment, Benefit Plan, Covered Dependent, Dependent, Time
-Off Accrual Tier, Pay Statement, Pay Statement Line, Payroll Run, Recurring
-Pay Item, Time Entry, Timesheet, Checklist Template, Checklist Template
-Step, Company Policy, Policy Acknowledgment.
+Common setup entities: Employees, Departments, Jobs, Locations, Time Off
+Requests, Time Off Balances, Time Off Types, Emergency Contacts, Pay Rates,
+Onboardings, Onboarding Tasks, Offboardings, Offboarding Tasks, Performance
+Reviews, Review Cycles, I-9 Forms, Job Changes, Benefit Enrollments, Benefit
+Plans, Dependents, Benefit Plan Rates, Covered Dependents, Company Policies,
+Policy Acknowledgments, Time Entries, Timesheets, Pay Periods, Checklist
+Template Steps, Checklist Templates, Holidays, Leaves of Absence,
+Candidates, Job Applications, Job Openings.
 
-Also available in the questionnaire: Applicant tracking, Benefit costs by
-coverage level, Work eligibility checks (Form I-9), Recurring allowances and
-deductions, Equal opportunity data, Bonuses and one-time pay, Offboarding,
-Open enrollment.
+Also available in the questionnaire: Time off balances, Training, Open
+enrollment, Goals, Life events, Review templates, Disciplinary actions, Job
+offers.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

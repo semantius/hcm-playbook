@@ -3,15 +3,14 @@ name: hcm-playbook
 description: >-
   Build a free Human Capital Management (HCM) module on Semantius. Use for
   requests to build an HCM, HRIS, employee records or core HR system, in any
-  wording. Typical entities: Employee, Department, Job Title, Location,
-  Emergency Contact, Compensation Record, Time Off Balance, Time Off Request,
-  Time Off Type, Holiday, Employee Document, Job Change, Time Off Policy, Time
-  Off Policy Assignment, Bank Account, Tax Withholding Election, Onboarding,
-  Onboarding Step, Pay Period, Payroll Input, Pay Code, Time Off Balance
-  Entry, Benefit Enrollment, Benefit Plan, Covered Dependent, Dependent, Time
-  Off Accrual Tier, Pay Statement, Pay Statement Line, Payroll Run, Recurring
-  Pay Item, Time Entry, Timesheet, Checklist Template, Checklist Template
-  Step, Company Policy, Policy Acknowledgment. Agent-first system of record:
+  wording. Typical entities: Employees, Departments, Jobs, Locations, Time Off
+  Requests, Time Off Balances, Time Off Types, Emergency Contacts, Pay Rates,
+  Onboardings, Onboarding Tasks, Offboardings, Offboarding Tasks, Performance
+  Reviews, Review Cycles, I-9 Forms, Job Changes, Benefit Enrollments, Benefit
+  Plans, Dependents, Benefit Plan Rates, Covered Dependents, Company Policies,
+  Policy Acknowledgments, Time Entries, Timesheets, Pay Periods, Checklist
+  Template Steps, Checklist Templates, Holidays, Leaves of Absence,
+  Candidates, Job Applications, Job Openings. Agent-first system of record:
   entities, relationships, roles, permissions, rules and business logic, from
   a data model driven by metadata.
 ---
@@ -33,58 +32,56 @@ against the user's instance.
 
 **Core:**
 
-- Employee records. Entities: Employee, Department, Job Title, Location.
-  Enums: Employment Type.
-- Emergency contacts. Entities: Emergency Contact.
-- Pay records. Entities: Compensation Record. Enums: Pay Change Reason.
-- Time off balances. Entities: Time Off Balance, Time Off Request, Time Off
-  Type.
-- Time off requests. Entities: Time Off Request, Time Off Type.
-- Company holidays. Entities: Holiday, Location.
-- Employee documents. Entities: Employee Document. Enums: Document Type.
-- Job history. Entities: Job Change, Department, Job Title, Location. Enums:
-  Job Change Reason.
-- Time off policies. Entities: Time Off Policy, Time Off Policy Assignment,
-  Time Off Balance, Time Off Request, Time Off Type.
-- Bank and tax details. Entities: Bank Account, Tax Withholding Election.
-- Onboarding. Entities: Onboarding, Onboarding Step.
+- Employee records. Entities: Employees, Departments, Jobs, Locations.
+  Enums: Employment Status, Employment Type.
+- Time off. Entities: Time Off Requests, Time Off Balances, Time Off Types.
+- Emergency contacts. Entities: Emergency Contacts. Enums: Relationship.
+- Pay rates. Entities: Pay Rates. Enums: Pay Change Reason.
+- Onboarding. Entities: Onboardings, Onboarding Tasks.
+- Offboarding. Entities: Offboardings, Offboarding Tasks. Enums: Termination
+  Reason.
+- Performance reviews. Entities: Performance Reviews, Review Cycles. Enums:
+  Performance Rating.
+- I-9 forms. Entities: I-9 Forms.
 
 **Common:**
 
-- Payroll preparation. Entities: Pay Period, Payroll Input, Compensation
-  Record, Pay Code.
-- Time off balance history. Entities: Time Off Balance, Time Off Balance
-  Entry, Time Off Type.
-- Benefits enrollment. Entities: Benefit Enrollment, Benefit Plan, Covered
-  Dependent, Dependent. Enums: Benefit Type.
-- Time off by length of service. Entities: Time Off Accrual Tier, Time Off
-  Balance, Time Off Policy, Time Off Policy Assignment, Time Off Request, Time
-  Off Type.
-- Payroll runs. Entities: Pay Statement, Pay Statement Line, Payroll Run,
-  Bank Account, Compensation Record, Pay Code, Pay Period, Recurring Pay Item,
-  Tax Withholding Election, Time Entry, Timesheet.
-- Onboarding templates. Entities: Checklist Template, Checklist Template
-  Step, Onboarding, Onboarding Step.
-- Policy acknowledgments. Entities: Company Policy, Policy Acknowledgment.
-- Time tracking. Entities: Time Entry, Timesheet.
+- Job changes. Entities: Job Changes, Departments, Jobs, Locations. Enums:
+  Job Change Reason.
+- Benefits enrollment. Entities: Benefit Enrollments, Benefit Plans,
+  Dependents, Benefit Plan Rates, Covered Dependents. Enums: Benefit Type,
+  Coverage Level, Relationship.
+- Policy acknowledgments. Entities: Company Policies, Policy
+  Acknowledgments.
+- Time tracking. Entities: Time Entries, Timesheets, Pay Periods.
+- Checklist templates. Entities: Checklist Template Steps, Checklist
+  Templates, Offboarding Tasks, Offboardings, Onboarding Tasks, Onboardings.
+- Company holidays. Entities: Holidays.
+- Leaves of absence. Entities: Leaves of Absence. Enums: Leave Type.
+- Applicant tracking. Entities: Candidates, Job Applications, Job Openings,
+  Departments, Jobs, Locations. Enums: Candidate Source, Hiring Stage,
+  Rejection Reason.
 
 **Also available:**
 
-- Applicant tracking. Entities: Candidate, Job Application, Job Opening,
-  Department, Job Title, Location. Enums: Candidate Source, Employment Type,
-  Hiring Stage, Rejection Reason.
-- Benefit costs by coverage level. Entities: Benefit Enrollment, Benefit
-  Plan, Benefit Plan Rate. Enums: Benefit Type.
-- Work eligibility checks (Form I-9). Entities: Work Eligibility Check.
-- Recurring allowances and deductions. Entities: Recurring Pay Item, Pay
-  Code.
-- Equal opportunity data. Entities: EEO Self-Identification, Job Title.
-  Enums: EEO Job Category.
-- Bonuses and one-time pay. Entities: Bonus. Enums: Bonus Type.
-- Offboarding. Entities: Offboarding, Offboarding Step. Enums: Leaving
-  Reason.
-- Open enrollment. Entities: Benefit Enrollment, Enrollment Period, Benefit
-  Plan, Covered Dependent, Dependent. Enums: Benefit Type.
+- Time off balances. Entities: Time Off Adjustments, Time Off Policies, Time
+  Off Balances, Time Off Policy Assignments, Time Off Requests, Time Off
+  Types.
+- Training. Entities: Courses, Training Assignments. Enums: Training
+  Category.
+- Open enrollment. Entities: Enrollment Periods, Benefit Enrollments,
+  Benefit Plan Rates, Benefit Plans, Covered Dependents, Dependents. Enums:
+  Benefit Type, Coverage Level.
+- Goals. Entities: Goals. Enums: Goal Type.
+- Life events. Entities: Life Events, Benefit Enrollments, Benefit Plans,
+  Covered Dependents, Dependents. Enums: Benefit Type, Coverage Level, Life
+  Event Type.
+- Review templates. Entities: Review Answers, Review Questions, Review
+  Templates, Performance Reviews, Review Cycles.
+- Disciplinary actions. Entities: Disciplinary Actions. Enums: Disciplinary
+  Action Type.
+- Job offers. Entities: Job Offers, Candidates, Job Applications, Job
+  Openings.
 
 **On request:**
 
@@ -93,98 +90,136 @@ the user that they exist. Show the whole list when the user wants to see it.
 When the user asks for one, in the initial request or later, build it with
 these entities as the starting point. Reuse the ones the module already has.
 
-- Performance reviews. Entities: Performance Review, Review Cycle.
-- Application questions. Entities: Application Answer, Application
-  Question, Candidate, Job Application, Job Opening.
-- Benefit changes after life events. Entities: Benefit Enrollment, Benefit
-  Plan, Covered Dependent, Dependent, Life Event.
-- Health coverage offers (ACA). Entities: Benefit Plan, Health Coverage
-  Offer.
-- Job offers. Entities: Candidate, Job Application, Job Offer, Job
-  Opening.
-- Review questionnaires. Entities: Performance Review, Review Answer,
-  Review Cycle, Review Question, Review Template.
-- Offboarding templates. Entities: Checklist Template, Checklist Template
-  Step, Offboarding, Offboarding Step.
-- Job postings. Entities: Job Opening, Job Posting.
-- Benefit beneficiaries. Entities: Beneficiary, Benefit Plan.
-- Company announcements. Entities: Announcement.
-- Goals. Entities: Goal.
-- Interviews. Entities: Candidate, Interview, Interview Feedback, Job
-  Application, Job Opening.
-- Licenses and certifications. Entities: Certification, Employee
-  Certification.
-- Work schedules. Entities: Work Schedule.
-- Benefit provider contacts. Entities: Benefit Plan, Benefit Provider.
-- Disciplinary actions. Entities: Disciplinary Action.
-- Training. Entities: Course, Training Assignment.
-- Equipment assignment. Entities: Equipment, Equipment Assignment.
-- Background checks. Entities: Background Check, Candidate.
-- Leave of absence cases. Entities: Leave Case.
-- Meal and rest breaks. Entities: Break Policy.
-- Break records. Entities: Break, Break Policy.
-- Contractors. Entities: Contractor, Contractor Engagement.
-- Education history. Entities: Education Record.
-- Employee surveys. Entities: Survey, Survey Answer, Survey Question,
-  Survey Response.
-- Hiring requests. Entities: Department, Hiring Request, Job Title.
-- Pay grades and ranges. Entities: Job Title, Pay Grade.
-- Several legal employers. Entities: Legal Entity.
-- Several pay schedules. Entities: Pay Period, Pay Schedule.
-- Exit interviews. Entities: Exit Interview.
-- Extra pay for shifts. Entities: Shift Differential.
-- Additional managers. Entities: Reporting Relationship.
-- Bonus plans. Entities: Bonus, Bonus Plan.
-- Competencies. Entities: Competency, Competency Rating, Job Title.
-- Development plans. Entities: Development Action, Development Plan.
-- Employee recognition. Entities: Recognition.
-- Employee referrals. Entities: Candidate, Employee Referral, Job Opening.
-- Holiday calendars by employee group. Entities: Holiday, Holiday
-  Calendar, Location.
-- Improvement plans. Entities: Performance Improvement Plan.
-- Interview scorecards. Entities: Candidate, Interview, Interview
-  Feedback, Job Application, Job Opening, Scorecard Criterion, Scorecard
-  Rating, Scorecard Template.
-- Job levels and families. Entities: Job Family, Job Level, Job Title.
-- Labor cost allocation. Entities: Cost Center, Labor Allocation.
-- Leave taken in single days or hours. Entities: Leave Case, Leave Usage.
-- One-on-one meetings. Entities: One-on-One Meeting.
-- Pay reviews. Entities: Compensation Record, Pay Proposal, Pay Review
-  Cycle.
-- Peer feedback. Entities: Peer Feedback.
-- Position management. Entities: Department, Job Title, Position.
-- Published shift schedules. Entities: Location, Shift, Shift Schedule.
-- Shift scheduling. Entities: Location, Shift.
-- Time by project. Entities: Project, Time Entry.
-- Workplace injuries. Entities: Location, Workplace Injury.
-- Continued health coverage (COBRA). Entities: Benefit Enrollment, Benefit
-  Plan, COBRA Case, Covered Dependent, Dependent.
-- Talent pools. Entities: Candidate, Talent Pool, Talent Pool Member.
-- Skills. Entities: Employee Skill, Skill.
-- Accommodation requests. Entities: Accommodation Request.
-- Candidate assessments. Entities: Candidate, Candidate Assessment.
-- Employee relations cases. Entities: Case Participant, Employee Relations
-  Case.
-- Headcount planning. Entities: Department, Headcount Plan, Job Title,
-  Planned Hire.
-- HR help requests. Entities: HR Request.
-- Key results. Entities: Goal, Key Result.
-- Learning paths. Entities: Course, Learning Path, Learning Path Course,
-  Training Assignment.
-- Market pay comparison. Entities: Compensation Record, Job Title, Pay
-  Benchmark.
-- Open shifts. Entities: Location, Shift, Shift Claim.
-- Overtime requests. Entities: Overtime Request.
-- Several jobs per employee. Entities: Department, Job Assignment, Job
-  Title.
-- Succession planning. Entities: Succession Plan, Successor.
-- Talent reviews. Entities: Talent Assessment, Talent Review.
-- Teams across departments. Entities: Team, Team Member.
-- Training sessions. Entities: Course, Training Attendance, Training
-  Session.
-- Union membership. Entities: Union Membership.
-- Visa sponsorship. Entities: Visa Case.
-- Equity grants. Entities: Equity Grant.
+- Equal opportunity data. Entities: EEO Self-Identifications, Jobs.
+- Employee documents. Entities: Employee Documents.
+- Bonuses. Entities: Bonuses.
+- Interviews. Entities: Interview Participants, Interviews, Job
+  Applications.
+- Company property. Entities: Asset Assignments, Assets.
+- Licenses and certifications. Entities: Certifications, Employee
+  Certifications.
+- Pay grades. Entities: Jobs, Locations, Pay Grades.
+- Application questions. Entities: Application Answers, Application
+  Questions, Job Applications, Job Openings.
+- ACA coverage tracking. Entities: ACA Coverage Offers, Benefit Plans.
+- Employee surveys. Entities: Survey Answers, Survey Questions, Survey
+  Responses, Surveys.
+- Background checks. Entities: Background Checks, Candidates.
+- Beneficiaries. Entities: Beneficiaries, Benefit Enrollments, Benefit
+  Plans.
+- Compensation reviews. Entities: Compensation Recommendations,
+  Compensation Review Cycles, Pay Rates.
+- Exit interviews. Entities: Exit Interviews, Offboardings.
+- Payroll. Entities: Pay Codes, Pay Rates, Pay Schedules, Pay Statement
+  Lines, Pay Statements, Payroll Runs, Recurring Earnings and Deductions,
+  Tax Withholding Forms, Timesheets.
+- Payroll preparation. Entities: Pay Codes, Pay Periods, Pay Schedules,
+  Payroll Inputs.
+- Performance improvement plans. Entities: Performance Improvement Plans.
+- Workplace injuries. Entities: Locations, Workplace Injuries.
+- Job requisitions. Entities: Departments, Job Requisitions, Jobs.
+- Contractors. Entities: Contractors.
+- Direct deposit accounts. Entities: Direct Deposit Accounts.
+- Announcements. Entities: Announcements.
+- Required training. Entities: Courses, Jobs, Training Assignments,
+  Training Requirements.
+- Work schedules. Entities: Work Schedules.
+- Holiday calendars. Entities: Holiday Calendars, Holidays, Locations.
+- Personnel change requests. Entities: Personnel Change Requests.
+- Employee relations cases. Entities: Case Participants, Employee
+  Relations Cases.
+- Interview scorecards. Entities: Interview Scorecards, Interviews, Job
+  Applications, Job Openings, Scorecard Criteria, Scorecard Ratings.
+- Payroll tax accounts. Entities: Payroll Tax Accounts.
+- Tax withholding forms. Entities: Tax Withholding Forms.
+- Development plans. Entities: Development Actions, Development Plans.
+- Employee referrals. Entities: Candidates, Job Openings, Referrals.
+- Headcount planning. Entities: Departments, Headcount Plans, Jobs,
+  Planned Hires.
+- One-on-one meetings. Entities: One-on-One Meetings, Talking Points.
+- Peer reviews. Entities: Peer Reviews, Performance Reviews, Review
+  Cycles.
+- Recurring earnings and deductions. Entities: Recurring Earnings and
+  Deductions.
+- Shift scheduling. Entities: Locations, Shifts.
+- Accommodation requests. Entities: Accommodation Requests.
+- Cost centers. Entities: Cost Centers.
+- HR requests. Entities: HR Requests.
+- Legal entities. Entities: Legal Entities.
+- Position management. Entities: Departments, Jobs, Positions.
+- Project time. Entities: Project Tasks, Projects, Time Entries.
+- Training sessions. Entities: Courses, Session Registrations, Training
+  Sessions.
+- Intermittent leave. Entities: Leave Absences, Leaves of Absence.
+- Job levels and families. Entities: Job Families, Job Levels, Jobs.
+- Continuous feedback. Entities: Feedback.
+- Recognition. Entities: Recognitions.
+- Skills. Entities: Employee Skills, Skills.
+- Education records. Entities: Education Records.
+- Workers' compensation codes. Entities: Workers' Compensation Codes.
+- Benefit eligibility groups. Entities: Benefit Eligibility Groups,
+  Benefit Plans, Group Plan Offers.
+- Job postings. Entities: Job Openings, Job Postings.
+- Wage garnishments. Entities: Garnishments, Pay Codes.
+- Meal and rest breaks. Entities: Break Policies, Breaks, Time Entries.
+- COBRA cases. Entities: Benefit Enrollments, Benefit Plans, COBRA Cases,
+  Dependents.
+- Pay benchmarks. Entities: Jobs, Pay Benchmarks, Pay Rates.
+- Work visas. Entities: Work Visas.
+- Bonus plans. Entities: Bonus Plans, Bonus Targets, Bonuses.
+- Compensation budgets. Entities: Compensation Budgets, Compensation
+  Recommendations, Compensation Review Cycles, Departments.
+- Competencies. Entities: Competencies, Competency Ratings, Performance
+  Reviews.
+- Labor cost allocation. Entities: Cost Centers, Labor Allocations.
+- Teams. Entities: Team Members, Teams.
+- Candidate assessments. Entities: Candidate Assessments, Candidates.
+- Key results. Entities: Goals, Key Results.
+- Learning paths. Entities: Courses, Learning Path Courses, Learning
+  Paths, Training Assignments.
+- Succession planning. Entities: Jobs, Succession Plans, Successors.
+- Shift differentials. Entities: Shift Differentials.
+- Goal cycles. Entities: Goal Cycles, Goals.
+- Goal updates. Entities: Goal Updates, Goals.
+- Hiring teams. Entities: Hiring Team Members, Job Openings.
+- Talent reviews. Entities: Talent Assessments, Talent Reviews.
+- Time clocks. Entities: Locations, Time Clocks.
+- Calibration. Entities: Calibration Ratings, Calibration Sessions,
+  Performance Reviews.
+- Reporting relationships. Entities: Reporting Relationships.
+- Shift claims. Entities: Shift Claims, Shifts.
+- Talent pools. Entities: Candidates, Talent Pool Members, Talent Pools.
+- Overtime requests. Entities: Overtime Requests.
+- Shift swaps. Entities: Shift Swap Requests, Shifts.
+- Shift templates. Entities: Shift Templates, Shifts.
+- Additional pay rates. Entities: Additional Pay Rates, Jobs.
+- Attendance points. Entities: Attendance Points.
+- Certification requirements by job. Entities: Certifications, Employee
+  Certifications, Job Certification Requirements, Jobs.
+- Reference checks. Entities: Candidates, Job Applications, Reference
+  Checks.
+- Workers' compensation claims. Entities: Workers' Compensation Claims,
+  Workplace Injuries.
+- Job skill requirements. Entities: Employee Skills, Job Skill
+  Requirements, Jobs, Skills.
+- Equity grants. Entities: Equity Grants.
+- Employee availability. Entities: Employee Availability.
+- ACA measurement periods. Entities: ACA Measurement Periods, Timesheets.
+- Announcement receipts. Entities: Announcement Receipts, Announcements.
+- Benefit carriers. Entities: Benefit Carriers, Benefit Plans.
+- Benefit elections. Entities: Benefit Elections, Benefit Enrollments,
+  Benefit Plans, Enrollment Periods.
+- COBRA enrollments. Entities: Benefit Plan Rates, Benefit Plans, COBRA
+  Cases, COBRA Enrollments, Dependents.
+- Contractor engagements. Entities: Contractor Engagements, Contractors,
+  Departments.
+- Improvement plan checkpoints. Entities: Improvement Plan Checkpoints,
+  Performance Improvement Plans.
+- Previous jobs. Entities: Previous Jobs.
+- Required breaks. Entities: Break Policies, Required Breaks.
+- Shift schedules. Entities: Locations, Shift Schedules, Shifts.
+- Work schedule assignments. Entities: Work Schedule Assignments, Work
+  Schedules.
 
 **Related domains:**
 
@@ -193,24 +228,90 @@ with the entities it shares with this playbook. A shared entity may already
 exist on the instance, also under another name: look for it first and link
 to it.
 
-- Payroll processing (Cost Center, Employee, Legal Entity, Location)
-- IT access and device management (Department, Employee, Location)
-- Expense management (Cost Center, Department, Employee, Legal Entity)
-- Accounting (Cost Center, Department, Employee, Equipment, Legal Entity,
-  Location, Project)
-- Equity management
+- Payroll (Cost Centers, Departments, Employees, Legal Entities,
+  Locations, Pay Periods, Projects)
+- Expense management (Cost Centers, Departments, Employees, Legal
+  Entities)
+- IT service and access management (Assets, Departments, Employees,
+  Locations)
+- Accounting (Assets, Cost Centers, Departments, Employees, Legal
+  Entities, Locations, Pay Periods, Projects)
 - Insurance and retirement plan administration
-- Security compliance management
+- Workplace safety management
+- Equity management
+- Vendor and contract labor purchasing
+- Fleet management
 
-Similar products: BambooHR, HiBob, Paylocity, Rippling, UKG Ready, ADP
-Workforce Now, Paycor.
+Similar products: ADP Workforce Now, BambooHR, HiBob, Paylocity, Rippling,
+Paycor, UKG Ready.
 
 **Notes (modeling facts the build applies):**
 
-- A Benefit Enrollment also holds the choice for a coming plan year, with
-  the date submitted and a status such as chosen, declined or active.
-- Employee records the Social Security number, home address and the date the
-  hire was reported to the state (new hire reporting and wage record laws).
+- Employees records the home address, date of birth, Social Security number
+  and the date the hire was reported to the state (wage and new hire
+  reporting laws).
+- Leaves of Absence records the hours of leave used and the benefit premiums
+  paid during the leave (family and medical leave law).
+
+**Implementation notes (not part of the build):**
+
+What systems of this kind can do with these entities beyond keeping their
+records, such as exchanging data with another system, the most used first.
+The module works without it, with records entered by hand. A note belongs to
+all the entities it names: when one of them is not built, because the user
+left out its feature or the entity, the note is dropped too. Set none of it
+up during the build, and do not ask about it. Step 5 writes it down for the
+user.
+
+- Time off accrual run (Time Off Balances, Time Off Policies): Add earned
+  time off to every balance on a schedule and apply carryover at year end.
+- Electronic signatures (Job Offers, Policy Acknowledgments): Collect
+  legally valid signatures on offers, policies and forms.
+- Payroll data transfer (Employees, Pay Rates): Send new hires, pay
+  changes, approved hours and deductions to the payroll system for each pay
+  period.
+- Job board posting (Job Applications, Job Openings): Publish job openings
+  to job boards and take in the applications.
+- Calendar sync (Interviews, Time Off Requests): Put approved time off and
+  interviews in Google or Outlook calendars.
+- Direct deposit payments (Direct Deposit Accounts, Pay Statements): Send
+  net pay to employees' bank accounts through the banking network.
+- Payroll tax calculation and filing (Pay Statements, Payroll Runs, Tax
+  Withholding Forms): Calculate federal, state and local payroll taxes for
+  each run and file and pay them with the agencies.
+- ACA form filing (ACA Coverage Offers): Produce Forms 1094-C and 1095-C
+  and file them with the IRS.
+- Time clock punches (Time Entries): Take clock-in and clock-out times
+  from physical time clocks or a mobile app.
+- Payroll posting to accounting (Departments, Payroll Runs): Send the
+  totals of each payroll run to the accounting system as a journal entry.
+- Benefit carrier feeds (Benefit Enrollments, Dependents): Send
+  enrollments and changes to the insurance carriers.
+- User account provisioning (Employees): Create, change and close user
+  accounts in other systems when people start, move or leave.
+- New hire report to the state (Employees): Send each new hire to the
+  state directory of new hires.
+- Background check ordering (Background Checks): Order a check from a
+  screening provider and take back the result.
+- Online course delivery (Courses, Training Assignments): Take ready-made
+  courses from a content provider, play them and record completion.
+- E-Verify submission (I-9 Forms): Send Form I-9 data to E-Verify and take
+  back the case result.
+- Resume reading (Candidates): Read a resume file and fill in the
+  candidate's data.
+- Retirement plan contribution feed (Benefit Enrollments): Exchange 401(k)
+  eligibility and contribution elections with the recordkeeper.
+- Candidate text messages (Candidates): Send text messages to candidates
+  and take in their replies.
+- Interview self-scheduling (Interview Participants, Interviews): Read
+  interviewers' calendars and let the candidate book a free time.
+- Automatic shift scheduling (Employee Availability, Shift Schedules,
+  Shifts): Fill a shift schedule by rules for skills, availability and labor
+  budget.
+- On-demand pay (Pay Statements, Time Entries): Pay out part of the wages
+  already earned before payday through a payment service.
+- Market pay data import (Pay Benchmarks): Bring in market pay figures for
+  jobs from a salary data provider.
 
 Requirements, checked first in step 1. Nothing is built before
 they are met. Anything missing is offered together, not one
@@ -284,20 +385,18 @@ up front.
    Then ask upfront: "We recommend a short questionnaire first, so the setup
    fits your company. Or we can implement the common setup now." In the same
    message, tell the user what else is possible: "On request we can also add
-   Performance reviews, Application questions, Benefit changes after life
-   events, Health coverage offers (ACA), Job offers and 67 more. Just ask if
-   you want to see the full list." This is information, not a question.
+   Equal opportunity data, Employee documents, Bonuses, Interviews, Company
+   property and 94 more. Just ask if you want to see the full list." This is
+   information, not a question.
 
    If the user chooses the common setup, or gives no preference, include the
-   core features and the common features (Payroll preparation, Time off
-   balance history, Benefits enrollment, Time off by length of service,
-   Payroll runs, Onboarding templates, Policy acknowledgments, Time
-   tracking), and apply any feature choices already named in the request.
-   Also available features (Applicant tracking, Benefit costs by coverage
-   level, Work eligibility checks (Form I-9), Recurring allowances and
-   deductions, Equal opportunity data, Bonuses and one-time pay,
-   Offboarding, Open enrollment) are included only when the request or
-   questionnaire chooses them.
+   core features and the common features (Job changes, Benefits enrollment,
+   Policy acknowledgments, Time tracking, Checklist templates, Company
+   holidays, Leaves of absence, Applicant tracking), and apply any feature
+   choices already named in the request. Also available features (Time off
+   balances, Training, Open enrollment, Goals, Life events, Review
+   templates, Disciplinary actions, Job offers) are included only when the
+   request or questionnaire chooses them.
 
    If the user chooses the questionnaire, ask which features to include, in
    two messages. The core features are always included and are not listed.
@@ -332,3 +431,20 @@ up front.
    are the headline result and must always be shown. Never omit
    them, paraphrase them, or partially restate them. Never skip
    the verification run that produces them.
+
+   Before that response, write `hcm-automations-requirements.md` with the
+   implementation notes whose entities are all in the module now, in the
+   folder you work in, or hand it to the user as a file when there is none.
+   Leave out every note with an entity that was not built. For each one:
+   what has to happen, the entities it works with, how the work is done by
+   hand until then, and what is to be decided (the tool, the connection, how
+   often). Set nothing up and ask nothing. When no note is left, write no
+   file.
+
+   After the counts, tell the user in one sentence where the file is and
+   that the module works without it.
+
+   The user can have any of them set up later, in a separate session, or
+   connect it with a tool such as Zapier. When you are asked to, pick the
+   most direct way the other tool supports: a webhook if it can send its
+   changes, otherwise a schedule for the agent, otherwise a file import.
