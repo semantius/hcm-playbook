@@ -5,8 +5,8 @@ Grok Bot or Claude Code and your agent builds it for you: Employees,
 Departments, Jobs, Locations, and more.
 
 Run the single source of truth for your workforce, from the employee record
-to org structure, positions, and the full hire-to-retire lifecycle. Your
-agent builds it as a module on
+to org structure, jobs, and the full hire-to-retire lifecycle. Your agent
+builds it as a module on
 [Semantius](https://www.semantius.com), the agent-first operational
 data platform (free tier, or self-host it and keep your data). No
 per-seat HCM license, no vendor lock-in: the
