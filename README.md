@@ -44,8 +44,8 @@ always-on agent (like Meta Muse or Grok Bot), or to one of the
 [20+ coding agents](https://www.skills.sh/agent) that support skills
 (like Claude Code):
 
-```
-Install the playbook skill from github.com/semantius/hcm-playbook with npx skills
+```md
+Install the playbook skill from github.com/semantius/hcm-playbook with npx skills, then build my Human Capital Management (HCM) module with Semantius.
 ```
 
 ## Then instruct your agent
