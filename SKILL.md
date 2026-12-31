@@ -1,8 +1,8 @@
 ---
 name: hcm-playbook
 description: >-
-  Build a free Human Capital Management (HCM) module on Semantius. Use for
-  requests to build an HCM, HRIS, employee records or core HR system, in any
+  Build a free Human Capital Management (HCM) module on Semantius. Also use
+  for requests to build HRIS, employee records or core HR systems, in any
   wording. Typical entities: Employees, Departments, Jobs, Locations, Time Off
   Requests, Time Off Balances, Time Off Types, Emergency Contacts, Pay Rates,
   Onboardings, Onboarding Tasks, Offboardings, Offboarding Tasks, Performance

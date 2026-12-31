@@ -45,7 +45,7 @@ always-on agent (like Meta Muse or Grok Bot), or to one of the
 (like Claude Code):
 
 ```
-Install the playbook skill from github.com/semantius/hcm-playbook
+Install the playbook skill from github.com/semantius/hcm-playbook with npx skills
 ```
 
 ## Then instruct your agent
