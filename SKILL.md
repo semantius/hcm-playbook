@@ -32,56 +32,81 @@ against the user's instance.
 
 **Core:**
 
-- Employee records. Entities: Employees, Departments, Jobs, Locations.
-  Enums: Employment Status, Employment Type.
-- Time off. Entities: Time Off Requests, Time Off Balances, Time Off Types.
-- Emergency contacts. Entities: Emergency Contacts. Enums: Relationship.
-- Pay rates. Entities: Pay Rates. Enums: Pay Change Reason.
-- Onboarding. Entities: Onboardings, Onboarding Tasks.
-- Offboarding. Entities: Offboardings, Offboarding Tasks. Enums: Termination
-  Reason.
-- Performance reviews. Entities: Performance Reviews, Review Cycles. Enums:
-  Performance Rating.
-- I-9 forms. Entities: I-9 Forms.
+- Employee records. Keep one record per employee with personal details,
+  department, location, job and manager. Entities: Employees, Departments,
+  Jobs, Locations. Enums: Employment Status, Employment Type.
+- Time off. Let employees request vacation, sick and other time off, have it
+  approved and see what is left. Entities: Time Off Requests, Time Off
+  Balances, Time Off Types.
+- Emergency contacts. Keep whom to call for each employee in an emergency.
+  Entities: Emergency Contacts. Enums: Relationship.
+- Pay rates. Record each employee's pay rate with its effective date and the
+  reason it changed. Entities: Pay Rates. Enums: Pay Change Reason.
+- Onboarding. Bring a new hire from accepted offer through the first weeks,
+  with start date, owner and progress. Entities: Onboardings, Onboarding
+  Tasks.
+- Offboarding. Handle a departure: notice, last day, reason, rehire
+  eligibility, final pay and returned property. Entities: Offboardings,
+  Offboarding Tasks. Enums: Termination Reason.
+- Performance reviews. Run review rounds in which the employee and the
+  manager assess the work of a period and give an overall rating. Entities:
+  Performance Reviews, Review Cycles. Enums: Performance Rating.
+- I-9 forms. Verify and reverify the right to work of each new hire and keep
+  the proof. Entities: I-9 Forms.
 
 **Common:**
 
-- Job changes. Entities: Job Changes, Departments, Jobs, Locations. Enums:
-  Job Change Reason.
-- Benefits enrollment. Entities: Benefit Enrollments, Benefit Plans,
-  Dependents, Benefit Plan Rates, Covered Dependents. Enums: Benefit Type,
-  Coverage Level, Relationship.
-- Policy acknowledgments. Entities: Company Policies, Policy
+- Job changes. Record each promotion, transfer or manager change with its
+  effective date and reason. Entities: Job Changes, Departments, Jobs,
+  Locations. Enums: Job Change Reason.
+- Benefits enrollment. Keep the benefit plans and who is enrolled, with
+  dependents, coverage level and cost. Entities: Benefit Enrollments, Benefit
+  Plans, Dependents, Benefit Plan Rates, Covered Dependents. Enums: Benefit
+  Type, Coverage Level, Relationship.
+- Policy acknowledgments. Publish policies and the handbook and record who
+  has read and signed which version. Entities: Company Policies, Policy
   Acknowledgments.
-- Time tracking. Entities: Time Entries, Timesheets, Pay Periods.
-- Checklist templates. Entities: Checklist Template Steps, Checklist
-  Templates, Offboarding Tasks, Offboardings, Onboarding Tasks, Onboardings.
-- Company holidays. Entities: Holidays.
-- Leaves of absence. Entities: Leaves of Absence. Enums: Leave Type.
-- Applicant tracking. Entities: Candidates, Job Applications, Job Openings,
-  Departments, Jobs, Locations. Enums: Candidate Source, Hiring Stage,
-  Rejection Reason.
+- Time tracking. Record hours worked and approve timesheets for the pay
+  period. Entities: Time Entries, Timesheets, Pay Periods.
+- Checklist templates. Set up the standard onboarding and offboarding steps
+  once and reuse them for each hire or departure. Entities: Checklist Template
+  Steps, Checklist Templates, Offboarding Tasks, Offboardings, Onboarding
+  Tasks, Onboardings.
+- Company holidays. Keep the company's paid holidays. Entities: Holidays.
+- Leaves of absence. Handle longer leaves such as family, medical, parental
+  and military leave, with eligibility, notices, dates and return. Entities:
+  Leaves of Absence. Enums: Leave Type.
+- Applicant tracking. Open jobs, collect applications and move candidates
+  through the hiring stages. Entities: Candidates, Job Applications, Job
+  Openings, Departments, Jobs, Locations. Enums: Candidate Source, Hiring
+  Stage, Rejection Reason.
 
 **Also available:**
 
-- Time off balances. Entities: Time Off Adjustments, Time Off Policies, Time
-  Off Balances, Time Off Policy Assignments, Time Off Requests, Time Off
-  Types.
-- Training. Entities: Courses, Training Assignments. Enums: Training
-  Category.
-- Open enrollment. Entities: Enrollment Periods, Benefit Enrollments,
-  Benefit Plan Rates, Benefit Plans, Covered Dependents, Dependents. Enums:
-  Benefit Type, Coverage Level.
-- Goals. Entities: Goals. Enums: Goal Type.
-- Life events. Entities: Life Events, Benefit Enrollments, Benefit Plans,
-  Covered Dependents, Dependents. Enums: Benefit Type, Coverage Level, Life
-  Event Type.
-- Review templates. Entities: Review Answers, Review Questions, Review
+- Time off balances. Set how much time off employees earn and carry over,
+  assign the rules to employees, and correct balances. Entities: Time Off
+  Adjustments, Time Off Policies, Time Off Balances, Time Off Policy
+  Assignments, Time Off Requests, Time Off Types.
+- Training. Keep courses, assign them to employees and record completion.
+  Entities: Courses, Training Assignments. Enums: Training Category.
+- Open enrollment. Run the yearly window in which employees choose or change
+  their benefits. Entities: Enrollment Periods, Benefit Enrollments, Benefit
+  Plan Rates, Benefit Plans, Covered Dependents, Dependents. Enums: Benefit
+  Type, Coverage Level.
+- Goals. Set goals for employees and teams with a due date and follow them
+  to completion. Entities: Goals. Enums: Goal Type.
+- Life events. Handle marriage, birth or loss of coverage that lets an
+  employee change benefits during the year, with proof and deadline. Entities:
+  Life Events, Benefit Enrollments, Benefit Plans, Covered Dependents,
+  Dependents. Enums: Benefit Type, Coverage Level, Life Event Type.
+- Review templates. Set up the questions of a review once and keep an answer
+  for each question. Entities: Review Answers, Review Questions, Review
   Templates, Performance Reviews, Review Cycles.
-- Disciplinary actions. Entities: Disciplinary Actions. Enums: Disciplinary
-  Action Type.
-- Job offers. Entities: Job Offers, Candidates, Job Applications, Job
-  Openings.
+- Disciplinary actions. Record warnings and suspensions with the reason and
+  the employee's acknowledgment. Entities: Disciplinary Actions. Enums:
+  Disciplinary Action Type.
+- Job offers. Prepare, approve and send offers and record the answer.
+  Entities: Job Offers, Candidates, Job Applications, Job Openings.
 
 **On request:**
 
@@ -400,15 +425,15 @@ up front.
 
    If the user chooses the questionnaire, ask which features to include, in
    two messages. The core features are always included and are not listed.
-   List the common features with the entities each holds, say "We recommend
-   including all of these" and ask whether the user wants them all. The
-   reply is "all", "none" or the features the user wants. After the answer,
-   list the also available features the same way, without a recommendation,
-   and ask "Do you want any of these too?" The reply is "none", "all" or the
-   features the user wants. With one feature in a list, ask in the singular.
-   An included feature brings all its entities and enums. A feature that is
-   not included brings none of them. An entity that an included feature also
-   has is still built.
+   List the common features, each with what it does and the entities it
+   holds, say "We recommend including all of these" and ask whether the user
+   wants them all. The reply is "all", "none" or the features the user
+   wants. After the answer, list the also available features the same way,
+   without a recommendation, and ask "Do you want any of these too?" The
+   reply is "none", "all" or the features the user wants. With one feature
+   in a list, ask in the singular. An included feature brings all its
+   entities and enums. A feature that is not included brings none of them.
+   An entity that an included feature also has is still built.
 
    After the questionnaire or the common setup, do not ask a second scope
    question.
